@@ -1,0 +1,47 @@
+{
+    "area_cm2": 6.541049909094858,
+    "area_vx2": 8762336.823317133,
+    "bbox": [
+        [
+            3092.0146484375,
+            5722.146484375,
+            2907.123046875
+        ],
+        [
+            6213.7705078125,
+            7276.8916015625,
+            6612.31103515625
+        ]
+    ],
+    "elapsed_time_s": 405.541662012,
+    "format": "tifxyz",
+    "max_gen": 75,
+    "scale": [
+        0.05000000074505806,
+        0.05000000074505806
+    ],
+    "seed": [
+        4580.0,
+        6984.0,
+        4812.0
+    ],
+    "source": "vc_grow_seg_from_seed",
+    "target_volume": "20250521115057-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+    "type": "seg",
+    "uuid": "5f5ae324-68cb-4662-98aa-d45f3eeaeee3",
+    "vc_gsfs_mode": "explicit_seed",
+    "vc_gsfs_params": {
+        "cache_root": "<local cache folder>",
+        "cache_size": 3000000000.0,
+        "generations": 75,
+        "min_area_cm": 0.3,
+        "mode": "seed",
+        "normal_grid_path": "<local full copy of 20250521115057-surface-20260413222639-surface-m7-L0-th0.2.normal-grids>",
+        "snapshot-interval": 10,
+        "thread_limit": 1,
+        "use_cuda": false,
+        "voxelsize": 8.64
+    },
+    "vc_gsfs_version": "dev",
+    "note": "vc_grow_seg_from_seed at villa 3d56d06e; local paths in vc_gsfs_params replaced, nothing else changed"
+}

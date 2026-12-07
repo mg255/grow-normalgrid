@@ -1,0 +1,46 @@
+{
+    "area_cm2": 6.4953829690610325,
+    "area_vx2": 8701161.764904842,
+    "bbox": [
+        [
+            3621.280517578125,
+            5156.71533203125,
+            4256.36572265625
+        ],
+        [
+            6527.638671875,
+            8128.14013671875,
+            4952.32763671875
+        ]
+    ],
+    "elapsed_time_s": 28.089343595,
+    "format": "tifxyz",
+    "max_gen": 75,
+    "scale": [
+        0.05000000074505806,
+        0.05000000074505806
+    ],
+    "seed": [
+        5066.0,
+        6630.0,
+        4732.0
+    ],
+    "source": "vc_grow_seg_from_seed",
+    "target_volume": "20250521115057-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+    "type": "seg",
+    "uuid": "07166a58-e2ec-437d-b9ef-f29e2ade0e15",
+    "vc_gsfs_mode": "explicit_seed",
+    "vc_gsfs_params": {
+        "cache_root": "<local cache folder>",
+        "cache_size": 3000000000.0,
+        "generations": 75,
+        "min_area_cm": 0.3,
+        "mode": "seed",
+        "snapshot-interval": 10,
+        "thread_limit": 1,
+        "use_cuda": false,
+        "voxelsize": 8.64
+    },
+    "vc_gsfs_version": "dev",
+    "note": "vc_grow_seg_from_seed at villa 3d56d06e; local paths in vc_gsfs_params replaced, nothing else changed"
+}

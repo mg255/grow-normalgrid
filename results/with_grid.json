@@ -1,0 +1,58 @@
+{
+ "surface": "traces/with_grid",
+ "grid_rows_cols": [
+  152,
+  152
+ ],
+ "crop_rows_cols_half_open": null,
+ "vertices_valid": 21904,
+ "vertices_sampled": 5476,
+ "on_sheet": 0.8183,
+ "profile_offsets_vx": [
+  -6,
+  -5,
+  -4,
+  -3,
+  -2,
+  -1,
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "profile_on_sheet": [
+  0.037,
+  0.0396,
+  0.0417,
+  0.0625,
+  0.2687,
+  0.7525,
+  0.8247,
+  0.7649,
+  0.2871,
+  0.0533,
+  0.0347,
+  0.0315,
+  0.0317
+ ],
+ "vertices_with_normal": 5329,
+ "abs_nz_median": 0.28,
+ "median_edge_vx": 20.06,
+ "area_cm2_meta": 6.541049909094858,
+ "area_cm2_window": 6.58,
+ "elapsed_time_s_meta": 405.541662012,
+ "seed_meta": [
+  4580.0,
+  6984.0,
+  4812.0
+ ],
+ "normal_grid_path_in_meta": "<local full copy of 20250521115057-surface-20260413222639-surface-m7-L0-th0.2.normal-grids>",
+ "m7": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0175A/representations/predictions/surfaces/20250521115057-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+ "m7_chunks": {
+  "chunks_read": 374,
+  "chunks_missing_as_0": 0
+ }
+}

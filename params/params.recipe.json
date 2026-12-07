@@ -1,0 +1,12 @@
+{
+ "cache_root": "FILLED_IN_BY_grow.sh",
+ "cache_size": 3000000000.0,
+ "generations": 75,
+ "min_area_cm": 0.3,
+ "mode": "seed",
+ "normal_grid_path": "FILLED_IN_BY_grow.sh",
+ "snapshot-interval": 10,
+ "thread_limit": 1,
+ "use_cuda": false,
+ "voxelsize": 8.64
+}
