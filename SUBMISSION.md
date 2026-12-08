@@ -21,4 +21,4 @@ Target met at both seeds.
   trace against the public m7 prediction over https.
 - Traces, results and pictures for both seeds, with every number traced to its file.
 
-Code MIT, data CC BY-NC 4.0.
+Code MIT, data CC BY 4.0.

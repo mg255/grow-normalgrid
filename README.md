@@ -139,4 +139,5 @@ measure "on sheet" follows villa issue #2080.
 ## Licence
 
 Code and README under the **MIT licence** (`LICENSE`). The data in `traces/`, `results/` and `figures/` under
-**CC BY-NC 4.0** (`LICENSE-DATA`), because they are derived from the CC BY-NC 4.0 m7 prediction.
+**CC BY 4.0** (`LICENSE-DATA`). They are derived from Vesuvius Challenge open data (scan data and the m7
+prediction); that source keeps its own licence, CC BY-NC 4.0, see Credits.
